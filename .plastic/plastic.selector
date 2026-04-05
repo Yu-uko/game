@@ -1,0 +1,4 @@
+repository "几何之道@wechat_os_qy0yt7iiyx6dwrvdpq8hfrhya@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
